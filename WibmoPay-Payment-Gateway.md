@@ -89,7 +89,7 @@ The returning checksum is calculated by using `username|order_id|merchant_txn_id
             if let result = response {
                 print(result.status) // example printing status
             } else if let error = error {
-                print(error.localizedDescription)
+                print(error)
             }
         }
 ```
@@ -130,7 +130,7 @@ We have added Completion Handler for receiving response and error from the SDK, 
             if let result = response {
                 print(result.status) // example: we are printing status from the response.
             } else if let error = error {
-                print(error.localizedDescription)
+                print(error)
             }
         }
 ```
